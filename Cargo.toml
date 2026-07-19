@@ -1,0 +1,13 @@
+[package]
+name = "attestation-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "The common shape of who-says-so: an attestation is a claim about an attribute, by a party, by a method with stated coverage, against a jurisdiction's standard, on a date. Generic over the domain's criterion type. Carries no price, score, rating, token or economics of any kind — a neutral layer that imposed one project's economics would not be neutral."
+repository = "https://github.com/beehive-nature/attestation-core"
+keywords = ["attestation", "provenance", "eligibility"]
+categories = ["data-structures"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
